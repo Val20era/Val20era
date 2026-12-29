@@ -51,14 +51,6 @@ I run analytics end to end: from the data warehouse, SQL marts and event trackin
 
 ---
 
-## 📌 Featured Projects
-
-- **Campaign Performance Dashboard**  
-  `Power BI` · `DAX` · `Marketing Analytics`  
-  🔗 [View Repository](https://github.com/Val20era/Campaign-Performance-Dashboard)
-
----
-
 ## 🤝 Connect with Me
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Val_Era20)
