@@ -14,7 +14,6 @@ Most of my questions are about funnels, retention and churn, LTV, unit economics
  
 ## Projects
  
-- [Campaign Performance Dashboard](https://github.com/Val20era/Campaign-Performance-Dashboard): marketing campaign report in Power BI and DAX
  
 Some of my projects are in private repositories. If you'd like to look at the code, send me your GitHub username and I'll give you access.
  
